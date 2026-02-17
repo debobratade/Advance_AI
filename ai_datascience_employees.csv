@@ -1,0 +1,9 @@
+employee_id,name,age,department,salary,experience_years
+101,Amit,25.0,IT,40000.0,2
+102,Rahul,30.0,HR,50000.0,5
+103,Sneha,,IT,45000.0,3
+104,Priya,26.0,Finance,,1
+105,Vikas,35.0,HR,60000.0,8
+106,Anjali,,IT,48000.0,4
+107,Amit,25.0,IT,40000.0,2
+108,Rohit,28.0,Finance,,3
